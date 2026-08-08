@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/connectFragment">
+
+    <fragment
+        android:id="@+id/connectFragment"
+        android:name="ca.guelphrobotics.robotarm.ui.connect.ConnectFragment"
+        android:label="@string/nav_connect" />
+
+    <fragment
+        android:id="@+id/controlFragment"
+        android:name="ca.guelphrobotics.robotarm.ui.control.ControlFragment"
+        android:label="@string/nav_control" />
+
+    <fragment
+        android:id="@+id/limitsFragment"
+        android:name="ca.guelphrobotics.robotarm.ui.limits.LimitsFragment"
+        android:label="@string/nav_limits" />
+
+</navigation>

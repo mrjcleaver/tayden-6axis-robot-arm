@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Robot Arm</string>
+    <string name="nav_connect">Connect</string>
+    <string name="nav_control">Control</string>
+    <string name="nav_limits">Limits</string>
+
+    <string name="axis_base">Base</string>
+    <string name="axis_shoulder">Shoulder</string>
+    <string name="axis_elbow">Elbow</string>
+    <string name="axis_wrist_pitch">Wrist Pitch</string>
+    <string name="axis_wrist_roll">Wrist Roll</string>
+    <string name="axis_gripper">Gripper</string>
+
+    <string name="paired_devices">Paired Devices</string>
+    <string name="no_paired_devices">No paired devices found.\nPair your HC-06 in Android Bluetooth settings first.</string>
+    <string name="connected_to">Connected to %1$s</string>
+    <string name="disconnected">Disconnected</string>
+    <string name="tap_to_connect">Tap a device to connect</string>
+    <string name="connecting">Connecting...</string>
+    <string name="disconnect">Disconnect</string>
+
+    <string name="save_pose">Save Pose</string>
+    <string name="pose_name_hint">Pose name</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="load">Load</string>
+    <string name="saved_poses">Saved Poses</string>
+    <string name="no_poses">No saved poses yet</string>
+    <string name="not_connected_hint">Connect to HC-06 first</string>
+
+    <string name="limits_title">Stop-Point Limits</string>
+    <string name="limits_hint">Values are in degrees. Sliders are clamped to these ranges.</string>
+    <string name="min_label">Min deg</string>
+    <string name="max_label">Max deg</string>
+    <string name="save_limits">Save Limits</string>
+    <string name="limits_saved">Limits saved</string>
+    <string name="limits_error">Min must be less than Max</string>
+</resources>

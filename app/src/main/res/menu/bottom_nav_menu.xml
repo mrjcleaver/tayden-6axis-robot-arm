@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/connectFragment"
+        android:icon="@android:drawable/stat_sys_data_bluetooth"
+        android:title="@string/nav_connect" />
+    <item
+        android:id="@+id/controlFragment"
+        android:icon="@android:drawable/ic_menu_preferences"
+        android:title="@string/nav_control" />
+    <item
+        android:id="@+id/limitsFragment"
+        android:icon="@android:drawable/ic_menu_edit"
+        android:title="@string/nav_limits" />
+</menu>
